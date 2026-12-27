@@ -1,0 +1,6 @@
+*.xlsx
+.env*
+*.log
+.firebase/
+*service-account*.json
+seed.json
